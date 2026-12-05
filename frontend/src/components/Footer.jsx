@@ -116,11 +116,11 @@ export default function Footer() {
               </h4>
               <ul className="flex flex-col gap-3">
                 {[
-                  { label: 'Home', href: '/' },
-                  { label: 'About Us', href: '/#our-story' },
-                  { label: 'Product', href: '/products' },
-                  { label: 'Gallery', href: '/#gallery' },
-                  { label: 'Contact Us', href: '/contact' }
+                  { label: 'Home', href: '#' },
+                  { label: 'About Us', href: '#' },
+                  { label: 'Product', href: '#' },
+                  { label: 'Gallery', href: '#' },
+                  { label: 'Contact Us', href: '#' }
                 ].map((link) => (
                   <li key={link.label}>
                     <Link href={link.href} className="flex items-center gap-1.5 text-[#6d5e50] font-body text-sm font-semibold hover:text-[#384401] transition-colors group">
@@ -139,11 +139,11 @@ export default function Footer() {
               </h4>
               <ul className="flex flex-col gap-3">
                 {[
-                  { label: 'Shipping & Delivery', href: '/policies/shipping-policy' },
-                  { label: 'Return & Refund', href: '/policies/return-policy' },
-                  { label: 'Terms & Conditions', href: '/policies/terms-conditions' },
-                  { label: 'Privacy Policy', href: '/policies/privacy-policy' },
-                  { label: 'Help Center & Support', href: '/help' },
+                  { label: 'Shipping & Delivery', href: '#' },
+                  { label: 'Return & Refund', href: '#' },
+                  { label: 'Terms & Conditions', href: '#' },
+                  { label: 'Privacy Policy', href: '#' },
+                  { label: 'Help Center & Support', href: '#' },
                 ].map((link) => (
                   <li key={link.label}>
                     <Link href={link.href} className="flex items-center gap-1.5 text-[#6d5e50] font-body text-sm font-semibold hover:text-[#384401] transition-colors group">

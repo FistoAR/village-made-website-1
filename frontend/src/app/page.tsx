@@ -113,23 +113,24 @@ export default function Home() {
     <main className="relative w-full min-h-screen text-warm-cream">
       <HeroSection />
 
-      <AboutSection />
+      {/*<AboutSection />*/}
       
-      <WhyChooseSection />
+      {/*<WhyChooseSection />*/}
       
-      <ProductsSection />
+      {/*<ProductsSection />*/}
 
-      <OurProcessSection />
+      {/*<OurProcessSection />*/}
       
-      <GallerySection />
+      {/*<GallerySection />*/}
       
-      <CertificationSection />
+      {/*<CertificationSection />*/}
       
-      <TestimonialsSection />
+      {/*<TestimonialsSection />*/}
 
-      <MaltBannerSection />
+      {/*<MaltBannerSection />*/}
 
       {/* Slide-up bottom-right reviews reminder popup */}
+      {/*
       {promptProduct && (
         <div className="fixed bottom-6 right-6 z-[9999] bg-[#FAF9F5] border-2 border-[#eeddb9] rounded-2xl p-6 shadow-2xl max-w-sm w-full animate-slide-up text-stone-900 font-jakarta border-l-4 border-l-[#384401]">
           <button
@@ -175,7 +176,7 @@ export default function Home() {
             </button>
           </div>
         </div>
-      )}
+      )}*/}
 
       <Footer />
     </main>

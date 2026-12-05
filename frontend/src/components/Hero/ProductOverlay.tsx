@@ -209,6 +209,7 @@ export default function ProductOverlay({
                 }
               }
             }}
+            style={{ pointerEvents: 'none' }}
             className={[
               'w-full lg:w-full max-lg:w-[260px] max-lg:shrink-0 flex-shrink-0 transition-all duration-300',
               isExpanded 

@@ -6,7 +6,7 @@ import { Menu, X, ShoppingCart, User as UserIcon, Bell, ShieldCheck, CheckCheck,
 import { useApp } from '@/lib/context/AppContext';
 import LanguageSelector from '@/components/Language/LanguageSelector';
 import gsap from 'gsap';
-import DealOfTheDayBanner from '@/components/DealOfTheDayBanner';
+// import DealOfTheDayBanner from '@/components/DealOfTheDayBanner';
 
 interface NavbarProps {
   isHero?: boolean;
@@ -107,9 +107,9 @@ export default function Navbar({
 
   const navLinks = [
     { label: 'Home', href: isHero ? '#' : '/' },
-    { label: 'Products', href: '/products', isExternal: true },
-    { label: 'Bulk Orders', href: '/bulk-orders', isExternal: true },
-    { label: 'Contact', href: '/contact', isExternal: true },
+    { label: 'Products', href: isHero ? '#' : '/' },
+    { label: 'Bulk Orders', href: isHero ? '#' : '/' },
+    { label: 'Contact', href: isHero ? '#' : '/' },
   ];
 
   const displayCount = mounted ? cartCount : 0;
@@ -206,7 +206,7 @@ export default function Navbar({
 
         <div className="hidden lg:flex items-center gap-2">
           {/* Language Selector */}
-          <LanguageSelector scrolled={!isTransparent} />
+          {/*<LanguageSelector scrolled={!isTransparent} />*/}
 
           {/* Sound Toggle (Homepage Only) */}
           {isHero && (
@@ -224,7 +224,7 @@ export default function Navbar({
           )}
 
           {/* Admin Control Button if user is admin */}
-          {mounted && user?.role === 'admin' && isAdminAuth && (
+         {/* {mounted && user?.role === 'admin' && isAdminAuth && (
             <Link
               href="/admin"
               className={`w-9 h-9 flex items-center justify-center rounded-full border transition-all duration-300 text-sm cursor-pointer shadow-xs ${isTransparent
@@ -236,10 +236,10 @@ export default function Navbar({
             >
               <ShieldCheck className="w-4.5 h-4.5" />
             </Link>
-          )}
+          )}*/}
 
           {/* User Account Button (Desktop) - ONLY RENDER IF NOT ADMIN */}
-          {mounted && (!user || user.role !== 'admin' || !isAdminAuth) && (
+         {/* {mounted && (!user || user.role !== 'admin' || !isAdminAuth) && (
             <Link
               href={mounted && user ? "/account" : "/login"}
               className={`w-9 h-9 flex items-center justify-center rounded-full border transition-all duration-300 text-xs font-bold font-jakarta cursor-pointer shadow-xs ${
@@ -259,11 +259,11 @@ export default function Navbar({
                 <UserIcon className="w-4.5 h-4.5" />
               )}
             </Link>
-          )}
+          )}*/}
         </div>
 
         {/* Notifications Bell Dropdown */}
-        <div className="relative">
+        <div className="relative hidden">
           <button
             onClick={() => setShowNotifications(!showNotifications)}
             className={`w-9 h-9 flex items-center justify-center rounded-full border transition-all duration-300 text-sm cursor-pointer shadow-xs relative ${isTransparent
@@ -394,7 +394,7 @@ export default function Navbar({
         {/* Cart Button */}
         <Link
           href="/cart"
-          className={`relative w-9 h-9 flex items-center justify-center rounded-full border transition-all duration-300 text-sm cursor-pointer shadow-xs ${isTransparent
+          className={`relative w-9 h-9 flex items-center justify-center hidden rounded-full border transition-all duration-300 text-sm cursor-pointer shadow-xs ${isTransparent
               ? 'border-white/20 bg-black/40 text-white/95 hover:bg-white/10'
               : 'p-2 hover:bg-stone-200/50 text-[#3d2b1f] hover:text-[#4f5a30]'
             }`}
@@ -408,8 +408,8 @@ export default function Navbar({
           )}
         </Link>
 
-        {/* User Account Button (Mobile) - ONLY RENDER IF NOT ADMIN */}
-        {mounted && (!user || user.role !== 'admin' || !isAdminAuth) && (
+         {/*User Account Button (Mobile) - ONLY RENDER IF NOT ADMIN */}
+        {/*{mounted && (!user || user.role !== 'admin' || !isAdminAuth) && (
           <Link
             href={mounted && user ? "/account" : "/login"}
             className={`lg:hidden w-9 h-9 flex items-center justify-center rounded-full border transition-all duration-300 text-xs font-bold font-jakarta cursor-pointer shadow-xs ${
@@ -429,7 +429,7 @@ export default function Navbar({
               <UserIcon className="w-4.5 h-4.5" />
             )}
           </Link>
-        )}
+        )}*/}
 
         {/* Mobile menu toggle */}
         <div className="lg:hidden flex items-center">
@@ -460,7 +460,7 @@ export default function Navbar({
             </Link>
           ))}
           {/* Mobile Profile/Login Link */}
-          {mounted && user?.role === 'admin' && isAdminAuth ? (
+          {/*{mounted && user?.role === 'admin' && isAdminAuth ? (
             <Link
               href="/admin"
               onClick={() => setIsOpen(false)}
@@ -484,11 +484,11 @@ export default function Navbar({
               )}
               {mounted && user ? "My Account" : "Login / Register"}
             </Link>
-          )}
+          )}*/}
         </div>
       )}
     </header>
-    <DealOfTheDayBanner isPreloading={isPreloading} />
+    {/*<DealOfTheDayBanner isPreloading={isPreloading} />*/}
     </>
   );
 }
